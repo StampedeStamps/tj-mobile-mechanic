@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>T.J.'s Mobile Auto Repair | We Come To You</title>
+<meta name="description" content="T.J.'s Mobile Auto Repair - on-site auto mechanic. Oil changes, brakes, diagnostics and batteries done at your home or work.">
+<style>
+  :root{--bg:#16181b;--panel:#1f2226;--line:#2e3238;--text:#eceef1;--muted:#a3a9b2;--orange:#ff7a1a;--orange2:#ffa04d}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+  a{color:inherit}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+  .stripe{height:8px;background:repeating-linear-gradient(-45deg,var(--orange) 0 16px,#111 16px 32px)}
+  header{padding:18px 0;border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .logo{font-weight:900;font-size:1.25rem;letter-spacing:.5px}
+  .logo span{color:var(--orange)}
+  .hdr-call{text-decoration:none;font-weight:700;color:var(--orange2);white-space:nowrap}
+  .hero{padding:64px 0 56px;text-align:center;background:radial-gradient(ellipse at top,#2a2d33 0%,var(--bg) 70%)}
+  .tag{display:inline-block;border:1px solid var(--orange);color:var(--orange2);border-radius:999px;padding:4px 14px;font-size:.85rem;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+  h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.1;margin:18px 0 14px;font-weight:900}
+  h1 em{font-style:normal;color:var(--orange)}
+  .lead{color:var(--muted);font-size:1.15rem;max-width:620px;margin:0 auto 28px}
+  .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;text-decoration:none;font-weight:800;padding:14px 26px;border-radius:10px;font-size:1.05rem}
+  .btn-primary{background:var(--orange);color:#111}
+  .btn-ghost{border:2px solid var(--line);color:var(--text)}
+  section{padding:56px 0}
+  h2{font-size:1.8rem;margin-bottom:8px;font-weight:900}
+  .sub{color:var(--muted);margin-bottom:28px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;border-top:4px solid var(--orange)}
+  .card .ic{font-size:1.9rem}
+  .card h3{margin:10px 0 6px;font-size:1.1rem}
+  .card p{color:var(--muted);font-size:.95rem}
+  .why{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;counter-reset:s}
+  .step{padding-left:56px;position:relative}
+  .step::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;background:var(--orange);color:#111;font-weight:900;display:grid;place-items:center}
+  .step h3{font-size:1.05rem;margin-bottom:4px}
+  .step p{color:var(--muted);font-size:.95rem}
+  .contact{text-align:center}
+  .phone{display:block;font-size:clamp(1.8rem,7vw,2.8rem);font-weight:900;color:var(--orange);text-decoration:none;margin:10px 0 18px}
+  .info{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:26px}
+  .chip{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:8px 16px;color:var(--muted);font-size:.92rem}
+  footer{border-top:1px solid var(--line);padding:22px 0;text-align:center;color:var(--muted);font-size:.85rem}
+</style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+  <div class="wrap">
+    <div class="logo">T.J.'s <span>Mobile</span> Auto Repair</div>
+    <a class="hdr-call" href="tel:+15555550123">📞 (555) 555-0123</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <span class="tag">🔧 On-site mechanic · We come to you</span>
+    <h1>Car trouble? <em>T.J. comes to you.</em></h1>
+    <p class="lead">Honest, affordable auto repair done right in your driveway or at work. No tow truck, no waiting room, no hassle.</p>
+    <div class="btns">
+      <a class="btn btn-primary" href="tel:+15555550123">Call T.J. Now</a>
+      <a class="btn btn-ghost" href="sms:+15555550123?&body=Hi%20T.J.%2C%20I%20need%20help%20with%20my%20car%3A%20">Send a Text</a>
+    </div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Services</h2>
+    <p class="sub">Most common jobs done on the spot, wherever your car is parked.</p>
+    <div class="grid">
+      <div class="card"><div class="ic">🛢️</div><h3>Oil Changes &amp; Fluids</h3><p>Oil and filter, coolant, brake, transmission and power-steering fluid top-offs and flushes.</p></div>
+      <div class="card"><div class="ic">🛞</div><h3>Brakes &amp; Suspension</h3><p>Pads, rotors, calipers, shocks, struts and that squeak or clunk you keep hearing.</p></div>
+      <div class="card"><div class="ic">💡</div><h3>Diagnostics / Check Engine</h3><p>Computer scan to find out why the light is on, with a plain-English explanation.</p></div>
+      <div class="card"><div class="ic">🔋</div><h3>Batteries, Starters &amp; Alternators</h3><p>Won't start? Testing and replacement so you're back on the road fast.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p class="sub">Three easy steps. You never leave home.</p>
+    <div class="steps">
+      <div class="step"><h3>Call or text</h3><p>Tell T.J. what your car is doing and where it's parked.</p></div>
+      <div class="step"><h3>Get a free estimate</h3><p>Clear, up-front pricing before any work starts.</p></div>
+      <div class="step"><h3>T.J. fixes it on-site</h3><p>Repair done at your home or workplace while you go about your day.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Ready when you are</h2>
+    <p class="sub">Tap the number to call T.J. directly.</p>
+    <a class="phone" href="tel:+15555550123">(555) 555-0123</a>
+    <div class="btns">
+      <a class="btn btn-primary" href="tel:+15555550123">Call Now</a>
+      <a class="btn btn-ghost" href="sms:+15555550123?&body=Hi%20T.J.%2C%20I%20need%20help%20with%20my%20car%3A%20">Text T.J.</a>
+    </div>
+    <div class="info">
+      <span class="chip">🕗 Mon–Sat, 8 AM – 6 PM</span>
+      <span class="chip">📍 Serving your local area</span>
+      <span class="chip">💵 Cash · Card · Zelle</span>
+      <span class="chip">✅ Free estimates</span>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 T.J.'s Mobile Auto Repair · On-site auto mechanic</footer>
+<div class="stripe"></div>
+</body>
+</html>
